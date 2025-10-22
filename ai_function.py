@@ -22,7 +22,7 @@ from structure_set import get_crystal_structure
 
 # 初始化客户端
 client = OpenAI(
-    api_key="sk-60db7de0d1e44313a53a2665246aceda",
+    api_key="deepseek-API",
     base_url="https://api.deepseek.com/v1"
 )
 
@@ -2082,4 +2082,5 @@ def generate_density_map_from_description(
     print(f"{'='*100}\n")
 
     return density_map
+
 
